@@ -8,6 +8,7 @@
 * [forced-colors](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors)
 * [img: The Image Embed element (Alt text)](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Img)
 * [Screen reader](https://developer.mozilla.org/en-US/docs/Glossary/Screen_reader)
+* [Color Safe - Accessible colour pallette tool](https://webaim.org/blog/wcag-2-0-and-link-colors/)
 
 ## Web Standards
 * [Web Safe Colours](https://websafecolors.info/color-chart)
